@@ -4,7 +4,7 @@
 
 <p align="center"><b>此时此刻，关注自己，就在此间。</b><br>原生 macOS 专注与休息计时工具</p>
 
-<p align="center"><a href="https://github.com/stormaker/Interlude/releases/download/v0.1.0/Interlude-0.1.0.dmg"><b>下载 Interlude 0.1.0（DMG，25 MB）</b></a> · <a href="https://github.com/stormaker/Interlude/releases">所有版本</a> · <a href="#english">English</a></p>
+<p align="center"><a href="https://github.com/stormaker/Interlude/releases/download/v0.1.1/Interlude-0.1.1.dmg"><b>下载 Interlude 0.1.1（DMG，22 MB）</b></a> · <a href="https://github.com/stormaker/Interlude/releases">所有版本</a> · <a href="#english">English</a></p>
 
 ## 系统要求
 
@@ -13,7 +13,7 @@
 
 ## 安装
 
-1. 下载并打开 `Interlude-0.1.0.dmg`。
+1. 下载并打开 `Interlude-0.1.1.dmg`。
 2. 将 **Interlude.app** 拖到 **Applications**。
 3. 从 Applications 打开。Interlude 常驻菜单栏，点击倒计时数字即可唤出窗口。
 
@@ -22,7 +22,7 @@
 校验下载文件，结果应与 Release 中的 `.sha256` 一致：
 
 ```sh
-shasum -a 256 ~/Downloads/Interlude-0.1.0.dmg
+shasum -a 256 ~/Downloads/Interlude-0.1.1.dmg
 ```
 
 ## 功能
@@ -56,7 +56,7 @@ shasum -a 256 ~/Downloads/Interlude-0.1.0.dmg
 - 本仓库目前仅提供安装包，未包含源代码，也未附开源许可证。
 - 图标：[IconPark](https://github.com/bytedance/IconPark)，Apache-2.0。
 - 背景音乐：Zen Wind，grand_project，来自 [Pixabay](https://pixabay.com/)。
-- 可选的 macOS 系统提示音版权归 Apple Inc. 所有。Interlude 与 Apple 无关联。
+- 可选的 macOS 系统提示音直接读取自你的 Mac，不包含在安装包中。Interlude 与 Apple 无关联。
 
 ## English
 
@@ -64,6 +64,6 @@ Interlude is a native focus and break timer for the macOS menu bar, with a minim
 
 **Requires** an Apple Silicon Mac with macOS 13 or later.
 
-**Install:** [download the DMG](https://github.com/stormaker/Interlude/releases/download/v0.1.0/Interlude-0.1.0.dmg), drag Interlude.app to Applications, and open it. This build is not notarized by Apple, so macOS will block the first launch: try opening it once, then choose **Open Anyway** in **System Settings → Privacy & Security**.
+**Install:** [download the DMG](https://github.com/stormaker/Interlude/releases/download/v0.1.1/Interlude-0.1.1.dmg), drag Interlude.app to Applications, and open it. This build is not notarized by Apple, so macOS will block the first launch: try opening it once, then choose **Open Anyway** in **System Settings → Privacy & Security**.
 
 This repository currently hosts releases only; source code is not included.
