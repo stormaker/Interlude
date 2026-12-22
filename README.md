@@ -50,12 +50,36 @@ shasum -a 256 ~/Downloads/Interlude-0.1.1.dmg
 
 请在 [Issues](https://github.com/stormaker/Interlude/issues) 说明 macOS 版本、芯片型号和复现步骤。
 
+## 从源码构建
+
+需要 macOS、Xcode Command Line Tools、Rust stable 和 Python 3（仅测试使用）。
+
+```sh
+./scripts/build.sh
+open dist/Interlude.app
+```
+
+运行测试：
+
+```sh
+cargo test --manifest-path core/Cargo.toml --locked
+./scripts/test-sounds.sh
+./scripts/test-focus-music.sh
+./scripts/test-localization.sh
+python3 scripts/smoke.py   # 需要先构建
+```
+
+代码结构：`core/` 是 Rust 核心，`native/` 是 macOS 界面，`prototype/` 是早期网页原型。
+
+## 许可证
+
+项目代码以 [MIT 许可证](LICENSE) 开源。第三方图标与音频不在 MIT 范围内，各自适用原许可，见下方致谢。
+
 ## 说明与致谢
 
 - 技术：Rust 负责计时、记录与同步，SwiftUI / AppKit 提供原生界面，不含 WebView。
-- 本仓库目前仅提供安装包，未包含源代码，也未附开源许可证。
 - 图标：[IconPark](https://github.com/bytedance/IconPark)，Apache-2.0。
-- 背景音乐：Zen Wind，grand_project，来自 [Pixabay](https://pixabay.com/)。
+- 背景音乐：Zen Wind，grand_project，来自 [Pixabay](https://pixabay.com/)，适用 [Pixabay 内容许可](https://pixabay.com/service/license-summary/)。
 - 可选的 macOS 系统提示音直接读取自你的 Mac，不包含在安装包中。Interlude 与 Apple 无关联。
 
 ## English
@@ -66,4 +90,6 @@ Interlude is a native focus and break timer for the macOS menu bar, with a minim
 
 **Install:** [download the DMG](https://github.com/stormaker/Interlude/releases/download/v0.1.1/Interlude-0.1.1.dmg), drag Interlude.app to Applications, and open it. This build is not notarized by Apple, so macOS will block the first launch: try opening it once, then choose **Open Anyway** in **System Settings → Privacy & Security**.
 
-This repository currently hosts releases only; source code is not included.
+**Build from source:** run `./scripts/build.sh` with Xcode Command Line Tools and Rust stable installed.
+
+The code is [MIT licensed](LICENSE). Third-party icons and audio keep their own licenses.

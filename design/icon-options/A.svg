@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Interlude icon option A — interval</title>
+<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4F2EA"/><stop offset="1" stop-color="#E3E8DF"/></linearGradient><linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315D50"/><stop offset="1" stop-color="#163D33"/></linearGradient><linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A8BDB0"/><stop offset="1" stop-color="#6E9480"/></linearGradient></defs>
+<rect x="1" y="1" width="1022" height="1022" rx="223" fill="url(#base)"/>
+<rect x="2" y="2" width="1020" height="1020" rx="222" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="3"/>
+<path d="M478 258C348 274 248 380 248 512C248 644 348 750 478 766Z" fill="url(#ink)"/>
+<path d="M546 258C676 274 776 380 776 512C776 644 676 750 546 766Z" fill="url(#leaf)"/>
+<circle cx="512" cy="512" r="33" fill="#BF8F57"/>
+</svg>

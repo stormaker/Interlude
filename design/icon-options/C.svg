@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Interlude icon option C — sun and still water</title>
+<defs><linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#E9DED0"/><stop offset="1" stop-color="#F5F0E7"/></linearGradient><linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DCA56A"/><stop offset="1" stop-color="#AA674B"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#526C65"/><stop offset="1" stop-color="#263F3B"/></linearGradient></defs>
+<rect x="1" y="1" width="1022" height="1022" rx="223" fill="url(#base)"/>
+<rect x="2" y="2" width="1020" height="1020" rx="222" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3"/>
+<path d="M286 502C286 377 387 276 512 276C637 276 738 377 738 502Z" fill="url(#sun)"/>
+<path d="M256 574C328 530 385 530 457 574C529 618 586 618 658 574C697 550 730 540 768 546V662C697 656 658 668 599 700C520 743 461 739 388 696C340 668 302 656 256 660Z" fill="url(#water)"/>
+</svg>

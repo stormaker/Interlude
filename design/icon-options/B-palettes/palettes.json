@@ -1,0 +1,80 @@
+[
+  {
+    "file": "B1-mist-blue.svg",
+    "label": "霧藍",
+    "colors": [
+      "#303C54",
+      "#101C2A",
+      "#7F9DB3",
+      "#EFF7F5",
+      "#A7C7CD",
+      "#86A9B9",
+      "#44657F"
+    ]
+  },
+  {
+    "file": "B2-forest.svg",
+    "label": "墨綠",
+    "colors": [
+      "#294338",
+      "#10281F",
+      "#89AB91",
+      "#F5F0DF",
+      "#C6D7BD",
+      "#9DBAA0",
+      "#557B60"
+    ]
+  },
+  {
+    "file": "B3-stone.svg",
+    "label": "石灰",
+    "colors": [
+      "#494B4B",
+      "#242B2D",
+      "#ADADA5",
+      "#F3F1E9",
+      "#CCCBC3",
+      "#A9B1A9",
+      "#6E817A"
+    ]
+  },
+  {
+    "file": "B4-dusk.svg",
+    "label": "暮紫",
+    "colors": [
+      "#453D55",
+      "#211D31",
+      "#AA94B6",
+      "#F8EBEE",
+      "#D8BFCE",
+      "#B49AB9",
+      "#77628C"
+    ]
+  },
+  {
+    "file": "B5-clay.svg",
+    "label": "陶土",
+    "colors": [
+      "#F2E0D3",
+      "#DDC1AE",
+      "#FFF1DF",
+      "#BE7B56",
+      "#96573B",
+      "#5E7A6D",
+      "#35574A"
+    ]
+  },
+  {
+    "file": "B6-ivory.svg",
+    "label": "米白",
+    "colors": [
+      "#F5F3EA",
+      "#E2E8DE",
+      "#FFFFFF",
+      "#658675",
+      "#355D4D",
+      "#A7BA9E",
+      "#718E76"
+    ]
+  }
+]
